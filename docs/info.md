@@ -9,13 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-it works
-Explain how your project works
+it just works by existing
 
 ## How to test
 
 just do it :)
-Explain how to use your project
 
 ## External hardware
 
